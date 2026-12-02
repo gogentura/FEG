@@ -1,7 +1,7 @@
 {
   "version": "FEG-MEMORY-0.2",
-  "updated_at": "2026-12-01T02:13:47.061961+00:00",
-  "match_count": 6025,
+  "updated_at": "2026-12-02T02:40:40.135194+00:00",
+  "match_count": 6026,
   "teams": {
     "FC Groningen": {
       "matches": 82,
@@ -724,19 +724,19 @@
       "avg_goals_against": 1.5222
     },
     "Ipswich Town FC": {
-      "matches": 50,
+      "matches": 51,
       "goals_for": 53,
-      "goals_against": 106,
+      "goals_against": 108,
       "last5": [
         "D",
+        "L",
+        "L",
         "D",
-        "L",
-        "L",
-        "D"
+        "L"
       ],
-      "last_match": "2026-11-28T17:30:00Z",
-      "avg_goals_for": 1.06,
-      "avg_goals_against": 2.12
+      "last_match": "2026-12-01T20:00:00Z",
+      "avg_goals_for": 1.0392,
+      "avg_goals_against": 2.1176
     },
     "Liverpool FC": {
       "matches": 115,
@@ -2659,19 +2659,19 @@
       "avg_goals_against": 2.0
     },
     "Coventry City FC": {
-      "matches": 12,
-      "goals_for": 13,
+      "matches": 13,
+      "goals_for": 15,
       "goals_against": 24,
       "last5": [
-        "L",
         "W",
         "L",
         "W",
-        "L"
+        "L",
+        "W"
       ],
-      "last_match": "2026-11-28T15:00:00Z",
-      "avg_goals_for": 1.0833,
-      "avg_goals_against": 2.0
+      "last_match": "2026-12-01T20:00:00Z",
+      "avg_goals_for": 1.1538,
+      "avg_goals_against": 1.8462
     },
     "Hull City AFC": {
       "matches": 12,
