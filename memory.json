@@ -1,7 +1,7 @@
 {
   "version": "FEG-MEMORY-0.2",
-  "updated_at": "2026-12-06T20:37:25.122820+00:00",
-  "match_count": 6088,
+  "updated_at": "2026-12-07T08:21:17.229762+00:00",
+  "match_count": 6098,
   "teams": {
     "FC Groningen": {
       "matches": 83,
@@ -454,19 +454,19 @@
       "avg_goals_against": 1.4875
     },
     "FC Famalicão": {
-      "matches": 80,
-      "goals_for": 101,
-      "goals_against": 86,
+      "matches": 81,
+      "goals_for": 104,
+      "goals_against": 87,
       "last5": [
-        "L",
         "W",
         "L",
         "W",
-        "L"
+        "L",
+        "W"
       ],
-      "last_match": "2026-11-30T20:15:00Z",
-      "avg_goals_for": 1.2625,
-      "avg_goals_against": 1.075
+      "last_match": "2026-12-06T20:30:00Z",
+      "avg_goals_for": 1.284,
+      "avg_goals_against": 1.0741
     },
     "Sport Lisboa e Benfica": {
       "matches": 103,
@@ -574,19 +574,19 @@
       "avg_goals_against": 1.1099
     },
     "Real Betis Balompié": {
-      "matches": 95,
-      "goals_for": 147,
-      "goals_against": 121,
+      "matches": 96,
+      "goals_for": 153,
+      "goals_against": 126,
       "last5": [
-        "L",
         "W",
         "D",
         "W",
-        "L"
+        "L",
+        "W"
       ],
-      "last_match": "2026-11-28T13:00:00Z",
-      "avg_goals_for": 1.5474,
-      "avg_goals_against": 1.2737
+      "last_match": "2026-12-06T20:00:00Z",
+      "avg_goals_for": 1.5938,
+      "avg_goals_against": 1.3125
     },
     "Girona FC": {
       "matches": 84,
@@ -889,19 +889,19 @@
       "avg_goals_against": 1.6593
     },
     "Olympique de Marseille": {
-      "matches": 88,
-      "goals_for": 174,
+      "matches": 89,
+      "goals_for": 175,
       "goals_against": 123,
       "last5": [
         "W",
         "W",
-        "W",
         "L",
+        "W",
         "W"
       ],
-      "last_match": "2026-11-29T14:00:00Z",
-      "avg_goals_for": 1.9773,
-      "avg_goals_against": 1.3977
+      "last_match": "2026-12-06T19:45:00Z",
+      "avg_goals_for": 1.9663,
+      "avg_goals_against": 1.382
     },
     "West Ham United FC": {
       "matches": 76,
@@ -934,49 +934,49 @@
       "avg_goals_against": 1.3271
     },
     "Genoa CFC": {
-      "matches": 89,
-      "goals_for": 91,
-      "goals_against": 120,
+      "matches": 90,
+      "goals_for": 93,
+      "goals_against": 122,
       "last5": [
-        "W",
         "W",
         "L",
         "W",
-        "L"
+        "L",
+        "D"
       ],
-      "last_match": "2026-11-28T19:45:00Z",
-      "avg_goals_for": 1.0225,
-      "avg_goals_against": 1.3483
+      "last_match": "2026-12-06T11:30:00Z",
+      "avg_goals_for": 1.0333,
+      "avg_goals_against": 1.3556
     },
     "FC Internazionale Milano": {
-      "matches": 119,
-      "goals_for": 257,
-      "goals_against": 121,
+      "matches": 120,
+      "goals_for": 261,
+      "goals_against": 125,
       "last5": [
-        "W",
         "W",
         "D",
         "W",
-        "W"
+        "W",
+        "D"
       ],
-      "last_match": "2026-11-28T19:45:00Z",
-      "avg_goals_for": 2.1597,
-      "avg_goals_against": 1.0168
+      "last_match": "2026-12-05T17:00:00Z",
+      "avg_goals_for": 2.175,
+      "avg_goals_against": 1.0417
     },
     "Parma Calcio 1913": {
-      "matches": 89,
+      "matches": 90,
       "goals_for": 82,
-      "goals_against": 129,
+      "goals_against": 130,
       "last5": [
-        "D",
         "W",
+        "L",
         "L",
         "L",
         "L"
       ],
-      "last_match": "2026-11-28T14:00:00Z",
-      "avg_goals_for": 0.9213,
-      "avg_goals_against": 1.4494
+      "last_match": "2026-12-06T19:45:00Z",
+      "avg_goals_for": 0.9111,
+      "avg_goals_against": 1.4444
     },
     "ACF Fiorentina": {
       "matches": 89,
@@ -1069,49 +1069,49 @@
       "avg_goals_against": 1.5526
     },
     "AC Monza": {
-      "matches": 51,
-      "goals_for": 48,
+      "matches": 52,
+      "goals_for": 50,
       "goals_against": 98,
       "last5": [
         "L",
         "L",
-        "L",
         "W",
-        "L"
+        "L",
+        "W"
       ],
-      "last_match": "2026-11-29T17:00:00Z",
-      "avg_goals_for": 0.9412,
-      "avg_goals_against": 1.9216
+      "last_match": "2026-12-05T14:00:00Z",
+      "avg_goals_for": 0.9615,
+      "avg_goals_against": 1.8846
     },
     "AC Milan": {
-      "matches": 99,
-      "goals_for": 158,
+      "matches": 100,
+      "goals_for": 159,
       "goals_against": 105,
       "last5": [
-        "L",
+        "W",
         "W",
         "W",
         "W",
         "W"
       ],
-      "last_match": "2026-11-30T19:45:00Z",
-      "avg_goals_for": 1.596,
-      "avg_goals_against": 1.0606
+      "last_match": "2026-12-06T19:45:00Z",
+      "avg_goals_for": 1.59,
+      "avg_goals_against": 1.05
     },
     "Torino FC": {
-      "matches": 89,
-      "goals_for": 99,
-      "goals_against": 128,
+      "matches": 90,
+      "goals_for": 101,
+      "goals_against": 130,
       "last5": [
-        "L",
         "L",
         "D",
         "L",
-        "L"
+        "L",
+        "D"
       ],
-      "last_match": "2026-11-28T17:00:00Z",
-      "avg_goals_for": 1.1124,
-      "avg_goals_against": 1.4382
+      "last_match": "2026-12-06T11:30:00Z",
+      "avg_goals_for": 1.1222,
+      "avg_goals_against": 1.4444
     },
     "AS Monaco FC": {
       "matches": 101,
@@ -1219,19 +1219,19 @@
       "avg_goals_against": 1.5185
     },
     "OGC Nice": {
-      "matches": 80,
+      "matches": 81,
       "goals_for": 124,
-      "goals_against": 117,
+      "goals_against": 118,
       "last5": [
         "W",
         "W",
-        "W",
         "L",
-        "W"
+        "W",
+        "L"
       ],
-      "last_match": "2026-11-28T19:45:00Z",
-      "avg_goals_for": 1.55,
-      "avg_goals_against": 1.4625
+      "last_match": "2026-12-06T19:45:00Z",
+      "avg_goals_for": 1.5309,
+      "avg_goals_against": 1.4568
     },
     "Montpellier HSC": {
       "matches": 34,
@@ -1369,19 +1369,19 @@
       "avg_goals_against": 1.1939
     },
     "Udinese Calcio": {
-      "matches": 89,
+      "matches": 90,
       "goals_for": 100,
-      "goals_against": 130,
+      "goals_against": 134,
       "last5": [
-        "D",
         "L",
         "L",
         "D",
-        "W"
+        "W",
+        "L"
       ],
-      "last_match": "2026-11-29T11:30:00Z",
-      "avg_goals_for": 1.1236,
-      "avg_goals_against": 1.4607
+      "last_match": "2026-12-06T17:00:00Z",
+      "avg_goals_for": 1.1111,
+      "avg_goals_against": 1.4889
     },
     "Hellas Verona FC": {
       "matches": 76,
@@ -1399,19 +1399,19 @@
       "avg_goals_against": 1.6711
     },
     "SSC Napoli": {
-      "matches": 102,
+      "matches": 103,
       "goals_for": 153,
-      "goals_against": 105,
+      "goals_against": 106,
       "last5": [
-        "L",
         "D",
         "W",
         "D",
-        "D"
+        "D",
+        "L"
       ],
-      "last_match": "2026-11-29T14:00:00Z",
-      "avg_goals_for": 1.5,
-      "avg_goals_against": 1.0294
+      "last_match": "2026-12-05T19:45:00Z",
+      "avg_goals_for": 1.4854,
+      "avg_goals_against": 1.0291
     },
     "Real Sociedad de Fútbol": {
       "matches": 92,
@@ -1504,19 +1504,19 @@
       "avg_goals_against": 0.9263
     },
     "SS Lazio": {
-      "matches": 89,
-      "goals_for": 132,
-      "goals_against": 99,
+      "matches": 90,
+      "goals_for": 134,
+      "goals_against": 101,
       "last5": [
-        "W",
         "W",
         "D",
         "W",
-        "W"
+        "W",
+        "D"
       ],
-      "last_match": "2026-11-28T17:00:00Z",
-      "avg_goals_for": 1.4831,
-      "avg_goals_against": 1.1124
+      "last_match": "2026-12-06T14:00:00Z",
+      "avg_goals_for": 1.4889,
+      "avg_goals_against": 1.1222
     },
     "Venezia FC": {
       "matches": 51,
@@ -1564,34 +1564,34 @@
       "avg_goals_against": 1.112
     },
     "US Lecce": {
-      "matches": 89,
-      "goals_for": 68,
+      "matches": 90,
+      "goals_for": 69,
       "goals_against": 135,
       "last5": [
         "L",
-        "L",
         "D",
         "L",
-        "L"
+        "L",
+        "W"
       ],
-      "last_match": "2026-11-30T17:30:00Z",
-      "avg_goals_for": 0.764,
-      "avg_goals_against": 1.5169
+      "last_match": "2026-12-05T19:45:00Z",
+      "avg_goals_for": 0.7667,
+      "avg_goals_against": 1.5
     },
     "Atalanta BC": {
-      "matches": 111,
-      "goals_for": 190,
-      "goals_against": 132,
+      "matches": 112,
+      "goals_for": 192,
+      "goals_against": 134,
       "last5": [
-        "D",
         "L",
         "W",
         "D",
-        "W"
+        "W",
+        "D"
       ],
-      "last_match": "2026-11-30T17:30:00Z",
-      "avg_goals_for": 1.7117,
-      "avg_goals_against": 1.1892
+      "last_match": "2026-12-06T14:00:00Z",
+      "avg_goals_for": 1.7143,
+      "avg_goals_against": 1.1964
     },
     "Real Valladolid CF": {
       "matches": 38,
@@ -1624,34 +1624,34 @@
       "avg_goals_against": 1.3407
     },
     "Juventus FC": {
-      "matches": 109,
-      "goals_for": 169,
+      "matches": 110,
+      "goals_for": 173,
       "goals_against": 112,
       "last5": [
-        "L",
         "W",
         "D",
         "W",
-        "L"
+        "L",
+        "W"
       ],
-      "last_match": "2026-11-29T19:45:00Z",
-      "avg_goals_for": 1.5505,
-      "avg_goals_against": 1.0275
+      "last_match": "2026-12-06T17:00:00Z",
+      "avg_goals_for": 1.5727,
+      "avg_goals_against": 1.0182
     },
     "Como 1907": {
-      "matches": 94,
+      "matches": 95,
       "goals_for": 157,
-      "goals_against": 97,
+      "goals_against": 99,
       "last5": [
-        "W",
         "L",
         "W",
         "W",
-        "W"
+        "W",
+        "L"
       ],
-      "last_match": "2026-11-29T19:45:00Z",
-      "avg_goals_for": 1.6702,
-      "avg_goals_against": 1.0319
+      "last_match": "2026-12-05T14:00:00Z",
+      "avg_goals_for": 1.6526,
+      "avg_goals_against": 1.0421
     },
     "Leicester City FC": {
       "matches": 38,
@@ -1699,19 +1699,19 @@
       "avg_goals_against": 1.4327
     },
     "Club Atlético de Madrid": {
-      "matches": 122,
-      "goals_for": 225,
-      "goals_against": 139,
+      "matches": 123,
+      "goals_for": 230,
+      "goals_against": 145,
       "last5": [
+        "W",
+        "W",
+        "W",
         "L",
-        "W",
-        "W",
-        "W",
         "L"
       ],
-      "last_match": "2026-12-02T20:30:00Z",
-      "avg_goals_for": 1.8443,
-      "avg_goals_against": 1.1393
+      "last_match": "2026-12-06T20:00:00Z",
+      "avg_goals_for": 1.8699,
+      "avg_goals_against": 1.1789
     },
     "Borussia Mönchengladbach": {
       "matches": 80,
@@ -2599,19 +2599,19 @@
       "avg_goals_against": 2.2857
     },
     "Académico de Viseu FC": {
-      "matches": 12,
-      "goals_for": 16,
-      "goals_against": 15,
+      "matches": 13,
+      "goals_for": 17,
+      "goals_against": 18,
       "last5": [
         "W",
         "W",
-        "W",
+        "L",
         "L",
         "L"
       ],
-      "last_match": "2026-11-28T18:00:00Z",
-      "avg_goals_for": 1.3333,
-      "avg_goals_against": 1.25
+      "last_match": "2026-12-06T20:30:00Z",
+      "avg_goals_for": 1.3077,
+      "avg_goals_against": 1.3846
     },
     "Real Racing Club de Santander": {
       "matches": 15,
@@ -2719,19 +2719,19 @@
       "avg_goals_against": 1.8462
     },
     "Frosinone Calcio": {
-      "matches": 13,
-      "goals_for": 28,
-      "goals_against": 20,
+      "matches": 14,
+      "goals_for": 32,
+      "goals_against": 24,
       "last5": [
         "W",
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
-        "W"
+        "D"
       ],
-      "last_match": "2026-11-28T14:00:00Z",
-      "avg_goals_for": 2.1538,
-      "avg_goals_against": 1.5385
+      "last_match": "2026-12-05T17:00:00Z",
+      "avg_goals_for": 2.2857,
+      "avg_goals_against": 1.7143
     },
     "SC Paderborn 07": {
       "matches": 12,
