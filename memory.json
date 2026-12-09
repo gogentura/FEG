@@ -1,7 +1,7 @@
 {
   "version": "FEG-MEMORY-0.2",
-  "updated_at": "2026-12-08T18:34:55.206761+00:00",
-  "match_count": 6102,
+  "updated_at": "2026-12-09T11:30:55.115776+00:00",
+  "match_count": 6111,
   "teams": {
     "FC Groningen": {
       "matches": 83,
@@ -34,19 +34,19 @@
       "avg_goals_against": 1.7059
     },
     "Sporting Clube de Portugal": {
-      "matches": 108,
+      "matches": 109,
       "goals_for": 249,
       "goals_against": 102,
       "last5": [
         "W",
-        "W",
         "D",
         "L",
-        "W"
+        "W",
+        "D"
       ],
-      "last_match": "2026-12-04T20:15:00Z",
-      "avg_goals_for": 2.3056,
-      "avg_goals_against": 0.9444
+      "last_match": "2026-12-08T20:00:00Z",
+      "avg_goals_for": 2.2844,
+      "avg_goals_against": 0.9358
     },
     "Rio Ave FC": {
       "matches": 81,
@@ -64,19 +64,19 @@
       "avg_goals_against": 1.7037
     },
     "Feyenoord Rotterdam": {
-      "matches": 100,
-      "goals_for": 210,
-      "goals_against": 142,
+      "matches": 101,
+      "goals_for": 212,
+      "goals_against": 145,
       "last5": [
         "L",
         "L",
-        "L",
         "D",
+        "L",
         "L"
       ],
-      "last_match": "2026-12-05T15:30:00Z",
-      "avg_goals_for": 2.1,
-      "avg_goals_against": 1.42
+      "last_match": "2026-12-08T17:45:00Z",
+      "avg_goals_for": 2.099,
+      "avg_goals_against": 1.4356
     },
     "Willem II Tilburg": {
       "matches": 49,
@@ -649,34 +649,34 @@
       "avg_goals_against": 1.7654
     },
     "Paris Saint-Germain FC": {
-      "matches": 120,
-      "goals_for": 308,
-      "goals_against": 125,
+      "matches": 121,
+      "goals_for": 309,
+      "goals_against": 126,
       "last5": [
-        "W",
         "W",
         "D",
         "W",
-        "W"
+        "W",
+        "D"
       ],
-      "last_match": "2026-12-04T19:45:00Z",
-      "avg_goals_for": 2.5667,
-      "avg_goals_against": 1.0417
+      "last_match": "2026-12-08T20:00:00Z",
+      "avg_goals_for": 2.5537,
+      "avg_goals_against": 1.0413
     },
     "Manchester United FC": {
-      "matches": 95,
-      "goals_for": 141,
-      "goals_against": 144,
+      "matches": 96,
+      "goals_for": 142,
+      "goals_against": 145,
       "last5": [
-        "L",
         "D",
         "L",
         "L",
-        "W"
+        "W",
+        "D"
       ],
-      "last_match": "2026-12-05T16:35:00Z",
-      "avg_goals_for": 1.4842,
-      "avg_goals_against": 1.5158
+      "last_match": "2026-12-08T20:00:00Z",
+      "avg_goals_for": 1.4792,
+      "avg_goals_against": 1.5104
     },
     "Fulham FC": {
       "matches": 90,
@@ -919,19 +919,19 @@
       "avg_goals_against": 1.6711
     },
     "Aston Villa FC": {
-      "matches": 107,
-      "goals_for": 170,
-      "goals_against": 142,
+      "matches": 108,
+      "goals_for": 171,
+      "goals_against": 143,
       "last5": [
-        "D",
         "L",
         "D",
         "W",
+        "D",
         "D"
       ],
-      "last_match": "2026-12-05T15:00:00Z",
-      "avg_goals_for": 1.5888,
-      "avg_goals_against": 1.3271
+      "last_match": "2026-12-08T20:00:00Z",
+      "avg_goals_for": 1.5833,
+      "avg_goals_against": 1.3241
     },
     "Genoa CFC": {
       "matches": 90,
@@ -1159,9 +1159,9 @@
       "avg_goals_against": 1.4286
     },
     "FC Barcelona": {
-      "matches": 123,
-      "goals_for": 352,
-      "goals_against": 144,
+      "matches": 124,
+      "goals_for": 354,
+      "goals_against": 145,
       "last5": [
         "W",
         "W",
@@ -1169,9 +1169,9 @@
         "W",
         "W"
       ],
-      "last_match": "2026-12-05T20:00:00Z",
-      "avg_goals_for": 2.8618,
-      "avg_goals_against": 1.1707
+      "last_match": "2026-12-08T20:00:00Z",
+      "avg_goals_for": 2.8548,
+      "avg_goals_against": 1.1694
     },
     "Brentford FC": {
       "matches": 90,
@@ -1339,19 +1339,19 @@
       "avg_goals_against": 1.37
     },
     "Manchester City FC": {
-      "matches": 115,
-      "goals_for": 227,
-      "goals_against": 139,
+      "matches": 116,
+      "goals_for": 228,
+      "goals_against": 141,
       "last5": [
         "D",
         "D",
-        "D",
         "W",
-        "D"
+        "D",
+        "L"
       ],
-      "last_match": "2026-12-05T20:00:00Z",
-      "avg_goals_for": 1.9739,
-      "avg_goals_against": 1.2087
+      "last_match": "2026-12-08T20:00:00Z",
+      "avg_goals_for": 1.9655,
+      "avg_goals_against": 1.2155
     },
     "Bologna FC 1909": {
       "matches": 98,
@@ -1399,19 +1399,19 @@
       "avg_goals_against": 1.6711
     },
     "SSC Napoli": {
-      "matches": 103,
-      "goals_for": 153,
-      "goals_against": 106,
+      "matches": 104,
+      "goals_for": 155,
+      "goals_against": 107,
       "last5": [
-        "D",
         "W",
         "D",
         "D",
-        "L"
+        "L",
+        "W"
       ],
-      "last_match": "2026-12-05T19:45:00Z",
-      "avg_goals_for": 1.4854,
-      "avg_goals_against": 1.0291
+      "last_match": "2026-12-08T20:00:00Z",
+      "avg_goals_for": 1.4904,
+      "avg_goals_against": 1.0288
     },
     "Real Sociedad de Fútbol": {
       "matches": 92,
@@ -1489,19 +1489,19 @@
       "avg_goals_against": 1.4444
     },
     "AS Roma": {
-      "matches": 95,
+      "matches": 96,
       "goals_for": 167,
       "goals_against": 88,
       "last5": [
         "W",
-        "W",
         "D",
         "W",
-        "L"
+        "L",
+        "D"
       ],
-      "last_match": "2026-12-04T19:45:00Z",
-      "avg_goals_for": 1.7579,
-      "avg_goals_against": 0.9263
+      "last_match": "2026-12-08T20:00:00Z",
+      "avg_goals_for": 1.7396,
+      "avg_goals_against": 0.9167
     },
     "SS Lazio": {
       "matches": 90,
@@ -1684,19 +1684,19 @@
       "avg_goals_against": 1.49
     },
     "Villarreal CF": {
-      "matches": 104,
-      "goals_for": 181,
-      "goals_against": 149,
+      "matches": 105,
+      "goals_for": 185,
+      "goals_against": 151,
       "last5": [
-        "W",
         "L",
+        "W",
         "W",
         "W",
         "W"
       ],
-      "last_match": "2026-12-05T17:30:00Z",
-      "avg_goals_for": 1.7404,
-      "avg_goals_against": 1.4327
+      "last_match": "2026-12-08T17:45:00Z",
+      "avg_goals_for": 1.7619,
+      "avg_goals_against": 1.4381
     },
     "Club Atlético de Madrid": {
       "matches": 123,
@@ -1744,19 +1744,19 @@
       "avg_goals_against": 1.3529
     },
     "RB Leipzig": {
-      "matches": 93,
-      "goals_for": 170,
-      "goals_against": 141,
+      "matches": 94,
+      "goals_for": 171,
+      "goals_against": 142,
       "last5": [
         "W",
         "W",
-        "W",
         "D",
-        "L"
+        "L",
+        "D"
       ],
-      "last_match": "2026-12-05T14:30:00Z",
-      "avg_goals_for": 1.828,
-      "avg_goals_against": 1.5161
+      "last_match": "2026-12-08T20:00:00Z",
+      "avg_goals_for": 1.8191,
+      "avg_goals_against": 1.5106
     },
     "VfL Bochum 1848": {
       "matches": 34,
@@ -1939,19 +1939,19 @@
       "avg_goals_against": 1.8088
     },
     "FC Bayern München": {
-      "matches": 113,
-      "goals_for": 339,
-      "goals_against": 123,
+      "matches": 114,
+      "goals_for": 342,
+      "goals_against": 128,
       "last5": [
-        "W",
         "D",
         "L",
         "D",
-        "W"
+        "W",
+        "L"
       ],
-      "last_match": "2026-12-04T19:30:00Z",
+      "last_match": "2026-12-08T20:00:00Z",
       "avg_goals_for": 3.0,
-      "avg_goals_against": 1.0885
+      "avg_goals_against": 1.1228
     },
     "FC St. Pauli 1910": {
       "matches": 68,
@@ -2059,19 +2059,19 @@
       "avg_goals_against": 3.375
     },
     "Club Brugge KV": {
-      "matches": 27,
-      "goals_for": 43,
-      "goals_against": 53,
+      "matches": 28,
+      "goals_for": 44,
+      "goals_against": 55,
       "last5": [
+        "W",
+        "W",
+        "W",
         "L",
-        "W",
-        "W",
-        "W",
         "L"
       ],
-      "last_match": "2026-11-25T20:00:00Z",
-      "avg_goals_for": 1.5926,
-      "avg_goals_against": 1.963
+      "last_match": "2026-12-08T20:00:00Z",
+      "avg_goals_for": 1.5714,
+      "avg_goals_against": 1.9643
     },
     "Celtic FC": {
       "matches": 10,
@@ -2449,19 +2449,19 @@
       "avg_goals_against": 3.0
     },
     "SK Slavia Praha": {
-      "matches": 13,
-      "goals_for": 10,
-      "goals_against": 29,
+      "matches": 14,
+      "goals_for": 15,
+      "goals_against": 32,
       "last5": [
-        "L",
         "L",
         "D",
         "L",
-        "L"
+        "L",
+        "W"
       ],
-      "last_match": "2026-11-25T17:45:00Z",
-      "avg_goals_for": 0.7692,
-      "avg_goals_against": 2.2308
+      "last_match": "2026-12-08T20:00:00Z",
+      "avg_goals_for": 1.0714,
+      "avg_goals_against": 2.2857
     },
     "FK Bodø/Glimt": {
       "matches": 17,
@@ -2524,19 +2524,19 @@
       "avg_goals_against": 2.625
     },
     "Galatasaray SK": {
-      "matches": 17,
-      "goals_for": 26,
-      "goals_against": 29,
+      "matches": 18,
+      "goals_for": 29,
+      "goals_against": 32,
       "last5": [
         "L",
-        "L",
         "W",
         "W",
-        "W"
+        "W",
+        "D"
       ],
-      "last_match": "2026-11-24T17:45:00Z",
-      "avg_goals_for": 1.5294,
-      "avg_goals_against": 1.7059
+      "last_match": "2026-12-08T20:00:00Z",
+      "avg_goals_for": 1.6111,
+      "avg_goals_against": 1.7778
     },
     "FK Kairat": {
       "matches": 8,
@@ -2779,19 +2779,19 @@
       "avg_goals_against": 1.6667
     },
     "PAE AEK": {
-      "matches": 5,
-      "goals_for": 5,
-      "goals_against": 12,
+      "matches": 6,
+      "goals_for": 8,
+      "goals_against": 15,
       "last5": [
-        "W",
         "L",
         "L",
         "L",
-        "L"
+        "L",
+        "D"
       ],
-      "last_match": "2026-11-24T20:00:00Z",
-      "avg_goals_for": 1.0,
-      "avg_goals_against": 2.4
+      "last_match": "2026-12-08T20:00:00Z",
+      "avg_goals_for": 1.3333,
+      "avg_goals_against": 2.5
     },
     "LASK Linz": {
       "matches": 5,
@@ -2809,19 +2809,19 @@
       "avg_goals_against": 2.0
     },
     "Viking FK": {
-      "matches": 5,
-      "goals_for": 9,
-      "goals_against": 12,
+      "matches": 6,
+      "goals_for": 12,
+      "goals_against": 14,
       "last5": [
-        "L",
         "D",
         "L",
         "W",
-        "L"
+        "L",
+        "W"
       ],
-      "last_match": "2026-11-25T20:00:00Z",
-      "avg_goals_for": 1.8,
-      "avg_goals_against": 2.4
+      "last_match": "2026-12-08T17:45:00Z",
+      "avg_goals_for": 2.0,
+      "avg_goals_against": 2.3333
     },
     "Fenerbahçe SK": {
       "matches": 5,
@@ -2839,19 +2839,19 @@
       "avg_goals_against": 2.2
     },
     "Sabah FK": {
-      "matches": 5,
-      "goals_for": 5,
-      "goals_against": 14,
+      "matches": 6,
+      "goals_for": 7,
+      "goals_against": 18,
       "last5": [
-        "L",
         "W",
+        "L",
         "L",
         "L",
         "L"
       ],
-      "last_match": "2026-11-25T17:45:00Z",
-      "avg_goals_for": 1.0,
-      "avg_goals_against": 2.8
+      "last_match": "2026-12-08T17:45:00Z",
+      "avg_goals_for": 1.1667,
+      "avg_goals_against": 3.0
     }
   }
 }
