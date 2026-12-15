@@ -1,7 +1,7 @@
 {
   "version": "FEG-MEMORY-0.2",
-  "updated_at": "2026-12-14T14:14:40.239622+00:00",
-  "match_count": 6181,
+  "updated_at": "2026-12-15T14:01:22.650797+00:00",
+  "match_count": 6182,
   "teams": {
     "FC Groningen": {
       "matches": 84,
@@ -469,9 +469,9 @@
       "avg_goals_against": 1.0854
     },
     "Sport Lisboa e Benfica": {
-      "matches": 103,
-      "goals_for": 228,
-      "goals_against": 97,
+      "matches": 104,
+      "goals_for": 231,
+      "goals_against": 99,
       "last5": [
         "W",
         "W",
@@ -479,24 +479,24 @@
         "W",
         "W"
       ],
-      "last_match": "2026-12-05T15:30:00Z",
-      "avg_goals_for": 2.2136,
-      "avg_goals_against": 0.9417
+      "last_match": "2026-12-14T20:15:00Z",
+      "avg_goals_for": 2.2212,
+      "avg_goals_against": 0.9519
     },
     "Sporting Clube de Braga": {
-      "matches": 81,
-      "goals_for": 136,
-      "goals_against": 80,
+      "matches": 82,
+      "goals_for": 138,
+      "goals_against": 83,
       "last5": [
-        "L",
         "W",
         "W",
         "D",
-        "W"
+        "W",
+        "L"
       ],
-      "last_match": "2026-12-05T20:30:00Z",
-      "avg_goals_for": 1.679,
-      "avg_goals_against": 0.9877
+      "last_match": "2026-12-14T20:15:00Z",
+      "avg_goals_for": 1.6829,
+      "avg_goals_against": 1.0122
     },
     "CF Estrela da Amadora": {
       "matches": 82,
