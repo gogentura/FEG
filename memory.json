@@ -1,7 +1,7 @@
 {
   "version": "FEG-MEMORY-0.2",
-  "updated_at": "2026-12-18T12:53:09.017650+00:00",
-  "match_count": 6186,
+  "updated_at": "2026-12-18T22:04:23.600863+00:00",
+  "match_count": 6189,
   "teams": {
     "FC Groningen": {
       "matches": 84,
@@ -79,19 +79,19 @@
       "avg_goals_against": 1.4804
     },
     "Willem II Tilburg": {
-      "matches": 50,
+      "matches": 51,
       "goals_for": 48,
-      "goals_against": 99,
+      "goals_against": 101,
       "last5": [
-        "D",
         "L",
         "D",
         "W",
-        "D"
+        "D",
+        "L"
       ],
-      "last_match": "2026-12-13T13:30:00Z",
-      "avg_goals_for": 0.96,
-      "avg_goals_against": 1.98
+      "last_match": "2026-12-18T19:00:00Z",
+      "avg_goals_for": 0.9412,
+      "avg_goals_against": 1.9804
     },
     "AVS": {
       "matches": 68,
@@ -949,19 +949,19 @@
       "avg_goals_against": 1.3736
     },
     "FC Internazionale Milano": {
-      "matches": 122,
-      "goals_for": 265,
-      "goals_against": 130,
+      "matches": 123,
+      "goals_for": 270,
+      "goals_against": 131,
       "last5": [
-        "W",
         "W",
         "D",
         "L",
-        "D"
+        "D",
+        "W"
       ],
-      "last_match": "2026-12-13T14:00:00Z",
-      "avg_goals_for": 2.1721,
-      "avg_goals_against": 1.0656
+      "last_match": "2026-12-18T19:45:00Z",
+      "avg_goals_for": 2.1951,
+      "avg_goals_against": 1.065
     },
     "Parma Calcio 1913": {
       "matches": 91,
@@ -1504,19 +1504,19 @@
       "avg_goals_against": 0.9278
     },
     "SS Lazio": {
-      "matches": 91,
-      "goals_for": 136,
-      "goals_against": 102,
+      "matches": 92,
+      "goals_for": 142,
+      "goals_against": 104,
       "last5": [
-        "D",
         "W",
         "W",
         "D",
+        "W",
         "W"
       ],
-      "last_match": "2026-12-13T11:30:00Z",
-      "avg_goals_for": 1.4945,
-      "avg_goals_against": 1.1209
+      "last_match": "2026-12-18T17:30:00Z",
+      "avg_goals_for": 1.5435,
+      "avg_goals_against": 1.1304
     },
     "Venezia FC": {
       "matches": 53,
@@ -1564,19 +1564,19 @@
       "avg_goals_against": 1.1102
     },
     "US Lecce": {
-      "matches": 91,
-      "goals_for": 69,
-      "goals_against": 136,
+      "matches": 92,
+      "goals_for": 70,
+      "goals_against": 141,
       "last5": [
-        "D",
         "L",
         "L",
         "W",
+        "L",
         "L"
       ],
-      "last_match": "2026-12-12T17:00:00Z",
-      "avg_goals_for": 0.7582,
-      "avg_goals_against": 1.4945
+      "last_match": "2026-12-18T19:45:00Z",
+      "avg_goals_for": 0.7609,
+      "avg_goals_against": 1.5326
     },
     "Atalanta BC": {
       "matches": 113,
@@ -2164,19 +2164,19 @@
       "avg_goals_against": 1.6176
     },
     "Telstar 1963": {
-      "matches": 50,
-      "goals_for": 70,
+      "matches": 51,
+      "goals_for": 72,
       "goals_against": 89,
       "last5": [
-        "D",
         "L",
         "L",
         "D",
-        "L"
+        "L",
+        "W"
       ],
-      "last_match": "2026-12-13T11:15:00Z",
-      "avg_goals_for": 1.4,
-      "avg_goals_against": 1.78
+      "last_match": "2026-12-18T19:00:00Z",
+      "avg_goals_for": 1.4118,
+      "avg_goals_against": 1.7451
     },
     "CD Tondela": {
       "matches": 34,
@@ -2719,19 +2719,19 @@
       "avg_goals_against": 1.7143
     },
     "Frosinone Calcio": {
-      "matches": 15,
-      "goals_for": 35,
-      "goals_against": 26,
+      "matches": 16,
+      "goals_for": 37,
+      "goals_against": 32,
       "last5": [
-        "L",
         "L",
         "W",
         "D",
-        "W"
+        "W",
+        "L"
       ],
-      "last_match": "2026-12-11T19:45:00Z",
-      "avg_goals_for": 2.3333,
-      "avg_goals_against": 1.7333
+      "last_match": "2026-12-18T17:30:00Z",
+      "avg_goals_for": 2.3125,
+      "avg_goals_against": 2.0
     },
     "SC Paderborn 07": {
       "matches": 13,
