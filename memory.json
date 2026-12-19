@@ -1,7 +1,7 @@
 {
   "version": "FEG-MEMORY-0.2",
-  "updated_at": "2026-12-18T22:04:23.600863+00:00",
-  "match_count": 6189,
+  "updated_at": "2026-12-19T05:19:05.187694+00:00",
+  "match_count": 6190,
   "teams": {
     "FC Groningen": {
       "matches": 84,
@@ -1849,19 +1849,19 @@
       "avg_goals_against": 1.6914
     },
     "SV Werder Bremen": {
-      "matches": 81,
+      "matches": 82,
       "goals_for": 116,
-      "goals_against": 140,
+      "goals_against": 142,
       "last5": [
-        "L",
         "W",
         "D",
         "L",
+        "L",
         "L"
       ],
-      "last_match": "2026-12-13T18:30:00Z",
-      "avg_goals_for": 1.4321,
-      "avg_goals_against": 1.7284
+      "last_match": "2026-12-18T19:30:00Z",
+      "avg_goals_for": 1.4146,
+      "avg_goals_against": 1.7317
     },
     "1. FSV Mainz 05": {
       "matches": 81,
@@ -1939,19 +1939,19 @@
       "avg_goals_against": 1.8088
     },
     "FC Bayern München": {
-      "matches": 115,
-      "goals_for": 343,
+      "matches": 116,
+      "goals_for": 345,
       "goals_against": 131,
       "last5": [
-        "L",
         "D",
         "W",
         "L",
-        "L"
+        "L",
+        "W"
       ],
-      "last_match": "2026-12-13T16:30:00Z",
-      "avg_goals_for": 2.9826,
-      "avg_goals_against": 1.1391
+      "last_match": "2026-12-18T19:30:00Z",
+      "avg_goals_for": 2.9741,
+      "avg_goals_against": 1.1293
     },
     "FC St. Pauli 1910": {
       "matches": 68,
