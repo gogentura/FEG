@@ -1,7 +1,7 @@
 {
   "version": "FEG-MEMORY-0.2",
-  "updated_at": "2026-12-20T21:41:45.004468+00:00",
-  "match_count": 6234,
+  "updated_at": "2026-12-21T05:46:44.358484+00:00",
+  "match_count": 6237,
   "teams": {
     "FC Groningen": {
       "matches": 85,
@@ -379,19 +379,19 @@
       "avg_goals_against": 1.642
     },
     "CD Santa Clara": {
-      "matches": 82,
-      "goals_for": 88,
-      "goals_against": 85,
+      "matches": 83,
+      "goals_for": 89,
+      "goals_against": 86,
       "last5": [
-        "W",
         "L",
         "W",
         "D",
-        "L"
+        "L",
+        "D"
       ],
-      "last_match": "2026-12-12T15:30:00Z",
-      "avg_goals_for": 1.0732,
-      "avg_goals_against": 1.0366
+      "last_match": "2026-12-20T20:30:00Z",
+      "avg_goals_for": 1.0723,
+      "avg_goals_against": 1.0361
     },
     "AFC Ajax": {
       "matches": 93,
@@ -529,19 +529,19 @@
       "avg_goals_against": 1.5181
     },
     "Vitória SC": {
-      "matches": 82,
-      "goals_for": 100,
-      "goals_against": 102,
+      "matches": 83,
+      "goals_for": 101,
+      "goals_against": 103,
       "last5": [
-        "D",
         "L",
         "D",
         "D",
-        "W"
+        "W",
+        "D"
       ],
-      "last_match": "2026-12-13T18:00:00Z",
-      "avg_goals_for": 1.2195,
-      "avg_goals_against": 1.2439
+      "last_match": "2026-12-20T20:30:00Z",
+      "avg_goals_for": 1.2169,
+      "avg_goals_against": 1.241
     },
     "Athletic Club": {
       "matches": 100,
@@ -1399,19 +1399,19 @@
       "avg_goals_against": 1.6711
     },
     "SSC Napoli": {
-      "matches": 105,
-      "goals_for": 156,
-      "goals_against": 108,
+      "matches": 106,
+      "goals_for": 158,
+      "goals_against": 110,
       "last5": [
-        "D",
         "D",
         "L",
         "W",
+        "D",
         "D"
       ],
-      "last_match": "2026-12-13T19:45:00Z",
-      "avg_goals_for": 1.4857,
-      "avg_goals_against": 1.0286
+      "last_match": "2026-12-20T19:45:00Z",
+      "avg_goals_for": 1.4906,
+      "avg_goals_against": 1.0377
     },
     "Real Sociedad de Fútbol": {
       "matches": 94,
@@ -1549,19 +1549,19 @@
       "avg_goals_against": 1.3289
     },
     "Real Madrid CF": {
-      "matches": 127,
-      "goals_for": 287,
+      "matches": 128,
+      "goals_for": 290,
       "goals_against": 141,
       "last5": [
-        "L",
         "W",
         "D",
         "W",
+        "W",
         "W"
       ],
-      "last_match": "2026-12-13T20:00:00Z",
-      "avg_goals_for": 2.2598,
-      "avg_goals_against": 1.1102
+      "last_match": "2026-12-20T20:00:00Z",
+      "avg_goals_for": 2.2656,
+      "avg_goals_against": 1.1016
     },
     "US Lecce": {
       "matches": 92,
@@ -1579,19 +1579,19 @@
       "avg_goals_against": 1.5326
     },
     "Atalanta BC": {
-      "matches": 113,
-      "goals_for": 195,
-      "goals_against": 134,
+      "matches": 114,
+      "goals_for": 197,
+      "goals_against": 136,
       "last5": [
-        "W",
         "D",
         "W",
         "D",
-        "W"
+        "W",
+        "D"
       ],
-      "last_match": "2026-12-14T17:30:00Z",
-      "avg_goals_for": 1.7257,
-      "avg_goals_against": 1.1858
+      "last_match": "2026-12-20T19:45:00Z",
+      "avg_goals_for": 1.7281,
+      "avg_goals_against": 1.193
     },
     "Real Valladolid CF": {
       "matches": 38,
@@ -2629,19 +2629,19 @@
       "avg_goals_against": 2.3529
     },
     "RC Deportivo La Coruña": {
-      "matches": 16,
+      "matches": 17,
       "goals_for": 20,
-      "goals_against": 24,
+      "goals_against": 27,
       "last5": [
-        "D",
         "L",
         "L",
         "W",
-        "D"
+        "D",
+        "L"
       ],
-      "last_match": "2026-12-13T15:15:00Z",
-      "avg_goals_for": 1.25,
-      "avg_goals_against": 1.5
+      "last_match": "2026-12-20T20:00:00Z",
+      "avg_goals_for": 1.1765,
+      "avg_goals_against": 1.5882
     },
     "Málaga CF": {
       "matches": 17,
