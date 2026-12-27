@@ -1,7 +1,7 @@
 {
   "version": "FEG-MEMORY-0.2",
-  "updated_at": "2026-12-26T21:55:35.078306+00:00",
-  "match_count": 6249,
+  "updated_at": "2026-12-27T05:52:03.972668+00:00",
+  "match_count": 6250,
   "teams": {
     "FC Groningen": {
       "matches": 85,
@@ -814,19 +814,19 @@
       "avg_goals_against": 1.2473
     },
     "Newcastle United FC": {
-      "matches": 104,
-      "goals_for": 175,
-      "goals_against": 141,
+      "matches": 105,
+      "goals_for": 176,
+      "goals_against": 143,
       "last5": [
-        "W",
         "W",
         "L",
         "W",
-        "W"
+        "W",
+        "L"
       ],
-      "last_match": "2026-12-19T12:30:00Z",
-      "avg_goals_for": 1.6827,
-      "avg_goals_against": 1.3558
+      "last_match": "2026-12-26T20:00:00Z",
+      "avg_goals_for": 1.6762,
+      "avg_goals_against": 1.3619
     },
     "Southampton FC": {
       "matches": 38,
@@ -1339,19 +1339,19 @@
       "avg_goals_against": 1.3922
     },
     "Manchester City FC": {
-      "matches": 118,
-      "goals_for": 233,
-      "goals_against": 145,
+      "matches": 119,
+      "goals_for": 235,
+      "goals_against": 146,
       "last5": [
-        "W",
         "D",
         "L",
         "D",
+        "W",
         "W"
       ],
-      "last_match": "2026-12-19T15:00:00Z",
-      "avg_goals_for": 1.9746,
-      "avg_goals_against": 1.2288
+      "last_match": "2026-12-26T20:00:00Z",
+      "avg_goals_for": 1.9748,
+      "avg_goals_against": 1.2269
     },
     "Bologna FC 1909": {
       "matches": 100,
