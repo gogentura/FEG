@@ -1,7 +1,7 @@
 {
   "version": "FEG-MEMORY-0.2",
-  "updated_at": "2026-12-27T22:21:55.075390+00:00",
-  "match_count": 6253,
+  "updated_at": "2026-12-28T06:44:08.301981+00:00",
+  "match_count": 6250,
   "teams": {
     "FC Groningen": {
       "matches": 85,
@@ -664,19 +664,19 @@
       "avg_goals_against": 1.0328
     },
     "Manchester United FC": {
-      "matches": 99,
-      "goals_for": 147,
+      "matches": 98,
+      "goals_for": 145,
       "goals_against": 150,
       "last5": [
+        "L",
         "W",
         "D",
         "L",
-        "L",
-        "W"
+        "L"
       ],
-      "last_match": "2026-12-27T16:30:00Z",
-      "avg_goals_for": 1.4848,
-      "avg_goals_against": 1.5152
+      "last_match": "2026-12-20T16:30:00Z",
+      "avg_goals_for": 1.4796,
+      "avg_goals_against": 1.5306
     },
     "Fulham FC": {
       "matches": 93,
@@ -754,19 +754,19 @@
       "avg_goals_against": 1.2066
     },
     "Arsenal FC": {
-      "matches": 128,
-      "goals_for": 244,
-      "goals_against": 105,
+      "matches": 127,
+      "goals_for": 243,
+      "goals_against": 104,
       "last5": [
+        "D",
         "D",
         "L",
         "W",
-        "W",
-        "D"
+        "W"
       ],
-      "last_match": "2026-12-27T19:00:00Z",
-      "avg_goals_for": 1.9062,
-      "avg_goals_against": 0.8203
+      "last_match": "2026-12-20T16:30:00Z",
+      "avg_goals_for": 1.9134,
+      "avg_goals_against": 0.8189
     },
     "Wolverhampton Wanderers FC": {
       "matches": 76,
@@ -844,19 +844,19 @@
       "avg_goals_against": 2.2632
     },
     "Nottingham Forest FC": {
-      "matches": 93,
+      "matches": 92,
       "goals_for": 123,
-      "goals_against": 120,
+      "goals_against": 118,
       "last5": [
-        "D",
-        "D",
-        "D",
         "W",
-        "L"
+        "D",
+        "D",
+        "D",
+        "W"
       ],
-      "last_match": "2026-12-27T16:30:00Z",
-      "avg_goals_for": 1.3226,
-      "avg_goals_against": 1.2903
+      "last_match": "2026-12-20T14:00:00Z",
+      "avg_goals_for": 1.337,
+      "avg_goals_against": 1.2826
     },
     "AFC Bournemouth": {
       "matches": 93,
@@ -1189,19 +1189,19 @@
       "avg_goals_against": 1.3548
     },
     "Crystal Palace FC": {
-      "matches": 93,
-      "goals_for": 115,
-      "goals_against": 141,
+      "matches": 92,
+      "goals_for": 114,
+      "goals_against": 140,
       "last5": [
+        "L",
         "L",
         "D",
         "W",
-        "D",
         "D"
       ],
-      "last_match": "2026-12-27T19:00:00Z",
-      "avg_goals_for": 1.2366,
-      "avg_goals_against": 1.5161
+      "last_match": "2026-12-20T14:00:00Z",
+      "avg_goals_for": 1.2391,
+      "avg_goals_against": 1.5217
     },
     "AJ Auxerre": {
       "matches": 82,
@@ -1324,19 +1324,19 @@
       "avg_goals_against": 1.2841
     },
     "Chelsea FC": {
-      "matches": 103,
-      "goals_for": 174,
-      "goals_against": 143,
+      "matches": 102,
+      "goals_for": 171,
+      "goals_against": 142,
       "last5": [
+        "L",
         "W",
         "W",
         "D",
-        "L",
-        "W"
+        "L"
       ],
-      "last_match": "2026-12-27T14:00:00Z",
-      "avg_goals_for": 1.6893,
-      "avg_goals_against": 1.3883
+      "last_match": "2026-12-21T20:00:00Z",
+      "avg_goals_for": 1.6765,
+      "avg_goals_against": 1.3922
     },
     "Manchester City FC": {
       "matches": 119,
@@ -2659,19 +2659,19 @@
       "avg_goals_against": 2.5294
     },
     "Coventry City FC": {
-      "matches": 17,
-      "goals_for": 18,
-      "goals_against": 37,
+      "matches": 16,
+      "goals_for": 17,
+      "goals_against": 34,
       "last5": [
+        "L",
         "W",
         "L",
         "L",
-        "D",
-        "L"
+        "D"
       ],
-      "last_match": "2026-12-27T14:00:00Z",
-      "avg_goals_for": 1.0588,
-      "avg_goals_against": 2.1765
+      "last_match": "2026-12-19T15:00:00Z",
+      "avg_goals_for": 1.0625,
+      "avg_goals_against": 2.125
     },
     "Hull City AFC": {
       "matches": 17,
