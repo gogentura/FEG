@@ -1,7 +1,7 @@
 {
   "version": "FEG-MEMORY-0.2",
-  "updated_at": "2026-12-28T06:44:08.301981+00:00",
-  "match_count": 6250,
+  "updated_at": "2026-12-28T22:33:39.980860+00:00",
+  "match_count": 6253,
   "teams": {
     "FC Groningen": {
       "matches": 85,
@@ -259,19 +259,19 @@
       "avg_goals_against": 0.764
     },
     "Gil Vicente FC": {
-      "matches": 83,
-      "goals_for": 96,
-      "goals_against": 99,
+      "matches": 84,
+      "goals_for": 97,
+      "goals_against": 100,
       "last5": [
         "W",
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
-        "W"
+        "D"
       ],
-      "last_match": "2026-12-19T18:00:00Z",
-      "avg_goals_for": 1.1566,
-      "avg_goals_against": 1.1928
+      "last_match": "2026-12-28T18:45:00Z",
+      "avg_goals_for": 1.1548,
+      "avg_goals_against": 1.1905
     },
     "Sparta Rotterdam": {
       "matches": 84,
@@ -379,19 +379,19 @@
       "avg_goals_against": 1.6585
     },
     "CD Santa Clara": {
-      "matches": 83,
-      "goals_for": 89,
+      "matches": 84,
+      "goals_for": 93,
       "goals_against": 86,
       "last5": [
-        "L",
         "W",
         "D",
         "L",
-        "D"
+        "D",
+        "W"
       ],
-      "last_match": "2026-12-20T20:30:00Z",
-      "avg_goals_for": 1.0723,
-      "avg_goals_against": 1.0361
+      "last_match": "2026-12-27T15:30:00Z",
+      "avg_goals_for": 1.1071,
+      "avg_goals_against": 1.0238
     },
     "AFC Ajax": {
       "matches": 93,
@@ -484,49 +484,49 @@
       "avg_goals_against": 0.9619
     },
     "Sporting Clube de Braga": {
-      "matches": 83,
-      "goals_for": 141,
+      "matches": 84,
+      "goals_for": 143,
       "goals_against": 85,
       "last5": [
-        "W",
         "D",
         "W",
         "L",
+        "W",
         "W"
       ],
-      "last_match": "2026-12-22T18:45:00Z",
-      "avg_goals_for": 1.6988,
-      "avg_goals_against": 1.0241
+      "last_match": "2026-12-28T18:00:00Z",
+      "avg_goals_for": 1.7024,
+      "avg_goals_against": 1.0119
     },
     "CF Estrela da Amadora": {
-      "matches": 83,
+      "matches": 84,
       "goals_for": 84,
-      "goals_against": 133,
+      "goals_against": 137,
       "last5": [
-        "L",
         "D",
         "W",
         "L",
-        "D"
+        "D",
+        "L"
       ],
-      "last_match": "2026-12-20T18:00:00Z",
-      "avg_goals_for": 1.012,
-      "avg_goals_against": 1.6024
+      "last_match": "2026-12-27T15:30:00Z",
+      "avg_goals_for": 1.0,
+      "avg_goals_against": 1.631
     },
     "FC Arouca": {
-      "matches": 83,
-      "goals_for": 99,
-      "goals_against": 126,
+      "matches": 84,
+      "goals_for": 100,
+      "goals_against": 127,
       "last5": [
-        "L",
         "D",
         "L",
+        "D",
         "D",
         "D"
       ],
-      "last_match": "2026-12-19T20:30:00Z",
-      "avg_goals_for": 1.1928,
-      "avg_goals_against": 1.5181
+      "last_match": "2026-12-28T18:45:00Z",
+      "avg_goals_for": 1.1905,
+      "avg_goals_against": 1.5119
     },
     "Vitória SC": {
       "matches": 83,
@@ -2569,19 +2569,19 @@
       "avg_goals_against": 2.1765
     },
     "CS Marítimo": {
-      "matches": 14,
+      "matches": 15,
       "goals_for": 14,
-      "goals_against": 29,
+      "goals_against": 31,
       "last5": [
         "L",
         "L",
         "L",
-        "L",
-        "D"
+        "D",
+        "L"
       ],
-      "last_match": "2026-12-20T18:00:00Z",
-      "avg_goals_for": 1.0,
-      "avg_goals_against": 2.0714
+      "last_match": "2026-12-28T18:00:00Z",
+      "avg_goals_for": 0.9333,
+      "avg_goals_against": 2.0667
     },
     "ADO Den Haag": {
       "matches": 16,
