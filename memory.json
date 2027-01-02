@@ -1,7 +1,7 @@
 {
   "version": "FEG-MEMORY-0.2",
-  "updated_at": "2027-01-01T19:57:08.964106+00:00",
-  "match_count": 6270,
+  "updated_at": "2027-01-02T06:27:23.771801+00:00",
+  "match_count": 6271,
   "teams": {
     "FC Groningen": {
       "matches": 85,
@@ -784,19 +784,19 @@
       "avg_goals_against": 1.8026
     },
     "Everton FC": {
-      "matches": 94,
-      "goals_for": 107,
-      "goals_against": 119,
+      "matches": 95,
+      "goals_for": 108,
+      "goals_against": 122,
       "last5": [
+        "L",
+        "L",
+        "L",
         "D",
-        "L",
-        "L",
-        "L",
-        "D"
+        "L"
       ],
-      "last_match": "2026-12-29T20:15:00Z",
-      "avg_goals_for": 1.1383,
-      "avg_goals_against": 1.266
+      "last_match": "2027-01-01T20:00:00Z",
+      "avg_goals_for": 1.1368,
+      "avg_goals_against": 1.2842
     },
     "Brighton & Hove Albion FC": {
       "matches": 94,
@@ -2314,19 +2314,19 @@
       "avg_goals_against": 1.3125
     },
     "Leeds United FC": {
-      "matches": 56,
-      "goals_for": 76,
-      "goals_against": 70,
+      "matches": 57,
+      "goals_for": 79,
+      "goals_against": 71,
       "last5": [
-        "W",
         "D",
         "W",
         "L",
+        "W",
         "W"
       ],
-      "last_match": "2026-12-29T19:30:00Z",
-      "avg_goals_for": 1.3571,
-      "avg_goals_against": 1.25
+      "last_match": "2027-01-01T20:00:00Z",
+      "avg_goals_for": 1.386,
+      "avg_goals_against": 1.2456
     },
     "Elche CF": {
       "matches": 55,
